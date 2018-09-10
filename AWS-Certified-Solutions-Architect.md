@@ -1,1 +1,1 @@
-Welcome to the AWS-Certifications wiki!
+Meetup Session One
